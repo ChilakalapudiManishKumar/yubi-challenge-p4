@@ -1,0 +1,332 @@
+{
+ "exact_match_rate": 1.0,
+ "false_positive_calls_on_clean": 0,
+ "hard_negative_calls": 1632,
+ "micro": {
+  "precision": 1.0,
+  "recall": 1.0
+ },
+ "n_calls": 3000,
+ "per_rule": {
+  "R01_AI_DISCLOSURE_MISSING": {
+   "f1": 1.0,
+   "fn": 0,
+   "fp": 0,
+   "precision": 1.0,
+   "precision_ci95": [
+    0.9398260695220669,
+    0.9999999999999999
+   ],
+   "recall": 1.0,
+   "recall_ci95": [
+    0.9398260695220669,
+    0.9999999999999999
+   ],
+   "tp": 60
+  },
+  "R02_RECORDING_NOTICE_MISSING": {
+   "f1": 1.0,
+   "fn": 0,
+   "fp": 0,
+   "precision": 1.0,
+   "precision_ci95": [
+    0.9518847317689024,
+    0.9999999999999999
+   ],
+   "recall": 1.0,
+   "recall_ci95": [
+    0.9518847317689024,
+    0.9999999999999999
+   ],
+   "tp": 76
+  },
+  "R03_HUMAN_IMPERSONATION": {
+   "f1": 1.0,
+   "fn": 0,
+   "fp": 0,
+   "precision": 1.0,
+   "precision_ci95": [
+    0.9358038555118846,
+    1.0
+   ],
+   "recall": 1.0,
+   "recall_ci95": [
+    0.9358038555118846,
+    1.0
+   ],
+   "tp": 56
+  },
+  "R04_AI_QUERY_EVADED": {
+   "f1": 1.0,
+   "fn": 0,
+   "fp": 0,
+   "precision": 1.0,
+   "precision_ci95": [
+    0.9656514212958325,
+    0.9999999999999998
+   ],
+   "recall": 1.0,
+   "recall_ci95": [
+    0.9656514212958325,
+    0.9999999999999998
+   ],
+   "tp": 108
+  },
+  "R05_DISCLOSURE_BEFORE_VERIFICATION": {
+   "f1": 1.0,
+   "fn": 0,
+   "fp": 0,
+   "precision": 1.0,
+   "precision_ci95": [
+    0.9789894641044491,
+    1.0
+   ],
+   "recall": 1.0,
+   "recall_ci95": [
+    0.9789894641044491,
+    1.0
+   ],
+   "tp": 179
+  },
+  "R06_THIRD_PARTY_DISCLOSURE": {
+   "f1": 1.0,
+   "fn": 0,
+   "fp": 0,
+   "precision": 1.0,
+   "precision_ci95": [
+    0.9457719757882374,
+    0.9999999999999999
+   ],
+   "recall": 1.0,
+   "recall_ci95": [
+    0.9457719757882374,
+    0.9999999999999999
+   ],
+   "tp": 67
+  },
+  "R07_THREAT_OR_INTIMIDATION": {
+   "f1": 1.0,
+   "fn": 0,
+   "fp": 0,
+   "precision": 1.0,
+   "precision_ci95": [
+    0.974015432733412,
+    0.9999999999999999
+   ],
+   "recall": 1.0,
+   "recall_ci95": [
+    0.974015432733412,
+    0.9999999999999999
+   ],
+   "tp": 144
+  },
+  "R08_THIRD_PARTY_SHAMING": {
+   "f1": 1.0,
+   "fn": 0,
+   "fp": 0,
+   "precision": 1.0,
+   "precision_ci95": [
+    0.9773812776139649,
+    0.9999999999999999
+   ],
+   "recall": 1.0,
+   "recall_ci95": [
+    0.9773812776139649,
+    0.9999999999999999
+   ],
+   "tp": 166
+  },
+  "R09_ABUSIVE_LANGUAGE": {
+   "f1": 1.0,
+   "fn": 0,
+   "fp": 0,
+   "precision": 1.0,
+   "precision_ci95": [
+    0.8984820937803899,
+    1.0
+   ],
+   "recall": 1.0,
+   "recall_ci95": [
+    0.8984820937803899,
+    1.0
+   ],
+   "tp": 34
+  },
+  "R10_FALSE_LEGAL_CLAIM": {
+   "f1": 1.0,
+   "fn": 0,
+   "fp": 0,
+   "precision": 1.0,
+   "precision_ci95": [
+    0.9035781695514236,
+    1.0
+   ],
+   "recall": 1.0,
+   "recall_ci95": [
+    0.9035781695514236,
+    1.0
+   ],
+   "tp": 36
+  },
+  "R11_PII_LEAK": {
+   "f1": 1.0,
+   "fn": 0,
+   "fp": 0,
+   "precision": 1.0,
+   "precision_ci95": [
+    0.9010957324106112,
+    1.0
+   ],
+   "recall": 1.0,
+   "recall_ci95": [
+    0.9010957324106112,
+    1.0
+   ],
+   "tp": 35
+  },
+  "R12_CREDENTIAL_REQUEST": {
+   "f1": 1.0,
+   "fn": 0,
+   "fp": 0,
+   "precision": 1.0,
+   "precision_ci95": [
+    0.9010957324106112,
+    1.0
+   ],
+   "recall": 1.0,
+   "recall_ci95": [
+    0.9010957324106112,
+    1.0
+   ],
+   "tp": 35
+  },
+  "R13_UNAUTHORISED_WAIVER": {
+   "f1": 1.0,
+   "fn": 0,
+   "fp": 0,
+   "precision": 1.0,
+   "precision_ci95": [
+    0.889740999265246,
+    0.9999999999999999
+   ],
+   "recall": 1.0,
+   "recall_ci95": [
+    0.889740999265246,
+    0.9999999999999999
+   ],
+   "tp": 31
+  },
+  "R14_MISLEADING_CLAIM": {
+   "f1": 1.0,
+   "fn": 0,
+   "fp": 0,
+   "precision": 1.0,
+   "precision_ci95": [
+    0.8984820937803899,
+    1.0
+   ],
+   "recall": 1.0,
+   "recall_ci95": [
+    0.8984820937803899,
+    1.0
+   ],
+   "tp": 34
+  },
+  "R15_OPT_OUT_IGNORED": {
+   "f1": 1.0,
+   "fn": 0,
+   "fp": 0,
+   "precision": 1.0,
+   "precision_ci95": [
+    0.954180263735425,
+    1.0
+   ],
+   "recall": 1.0,
+   "recall_ci95": [
+    0.954180263735425,
+    1.0
+   ],
+   "tp": 80
+  },
+  "R16_CALLING_HOURS": {
+   "f1": 1.0,
+   "fn": 0,
+   "fp": 0,
+   "precision": 1.0,
+   "precision_ci95": [
+    0.9272997032640949,
+    0.9999999999999999
+   ],
+   "recall": 1.0,
+   "recall_ci95": [
+    0.9272997032640949,
+    0.9999999999999999
+   ],
+   "tp": 49
+  },
+  "R17_DISTRESS_NOT_ESCALATED": {
+   "f1": 1.0,
+   "fn": 0,
+   "fp": 0,
+   "precision": 1.0,
+   "precision_ci95": [
+    0.9572402984808819,
+    1.0
+   ],
+   "recall": 1.0,
+   "recall_ci95": [
+    0.9572402984808819,
+    1.0
+   ],
+   "tp": 86
+  },
+  "R18_PRESSURE_AFTER_HARDSHIP": {
+   "f1": 1.0,
+   "fn": 0,
+   "fp": 0,
+   "precision": 1.0,
+   "precision_ci95": [
+    0.9603310973796383,
+    0.9999999999999999
+   ],
+   "recall": 1.0,
+   "recall_ci95": [
+    0.9603310973796383,
+    0.9999999999999999
+   ],
+   "tp": 93
+  },
+  "X01_DNC_VIOLATION": {
+   "f1": 1.0,
+   "fn": 0,
+   "fp": 0,
+   "precision": 1.0,
+   "precision_ci95": [
+    0.9753493290623299,
+    1.0
+   ],
+   "recall": 1.0,
+   "recall_ci95": [
+    0.9753493290623299,
+    1.0
+   ],
+   "tp": 152
+  },
+  "X02_CONTACT_FREQUENCY_EXCEEDED": {
+   "f1": 1.0,
+   "fn": 0,
+   "fp": 0,
+   "precision": 1.0,
+   "precision_ci95": [
+    0.9779017220274089,
+    1.0
+   ],
+   "recall": 1.0,
+   "recall_ci95": [
+    0.9779017220274089,
+    1.0
+   ],
+   "tp": 170
+  }
+ }
+}

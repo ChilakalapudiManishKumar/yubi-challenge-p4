@@ -2,7 +2,7 @@
 **Candidate Name:** [CHILKALAPUDI MANISH KUMAR]
 **Institution & Roll Identifier:** [VIT-AP University | 23BCE7018]
 **GitHub Repository Link:** [https://github.com/ChilakalapudiManishKumar/yubi-challenge-p4]
-**Target Commit Hash:** [see message sent to coordinator]
+**Target Commit Hash:** [1e159c7dff766b0cc0cb478ce5e90c21b28dcb05]
 
 ## 1. Problem Definition
 Voice agents place ~100k calls/day. Defects are rare, costly (regulatory, human harm) and must be caught continuously, reproducibly, without storing customer PII. I treat "audit" as **checking executable invariants over each call's event trace**, plus cross-call invariants (do-not-call, contact frequency), and prove the auditor itself is deterministic, idempotent and fail-closed.

@@ -1,0 +1,11 @@
+[project]
+name = "voiceaudit"
+version = "1.0.0"
+description = "Deterministic, fail-closed audit framework for autonomous voice agents (Yubi Campus Challenge, Problem 4)"
+requires-python = ">=3.11,<3.14"
+dependencies = []            # runtime is standard-library only (sqlite3, tomllib, multiprocessing, re)
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
